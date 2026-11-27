@@ -132,11 +132,15 @@ input {
 }
 
 .greeting > p:last-child {
+  font-weight: 700;
   grid-column: 2 / 3;
+  font-size: 1.4rem;
 }
 
 .greeting > p:first-of-type {
   align-self: self-end;
+  font-weight: 700;
+  font-size: smaller;
 }
 
 .greeting > img {
