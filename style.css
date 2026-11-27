@@ -105,6 +105,10 @@ a {
   min-width: 30px;
 }
 
+.notifications > p {
+  font-weight: 700;
+}
+
 .greeting > img {
   height: 60px;
   min-width: 60px;
